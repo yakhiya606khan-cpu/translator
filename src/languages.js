@@ -1,0 +1,21 @@
+export const LANGUAGES = [
+  { code: 'roman-ur', translateCode: 'ur', name: 'Roman Urdu', native: 'Roman Urdu (ABC)', speechCode: 'en-IN', isRomanUrdu: true },
+  { code: 'en', translateCode: 'en', name: 'English', native: 'English', speechCode: 'en-US' },
+  { code: 'ur', translateCode: 'ur', name: 'Urdu (Sahi Urdu)', native: 'اردو', speechCode: 'ur-PK' },
+  { code: 'hi', translateCode: 'hi', name: 'Hindi', native: 'हिन्दी', speechCode: 'hi-IN' },
+  { code: 'ar', translateCode: 'ar', name: 'Arabic', native: 'العربية', speechCode: 'ar-SA' },
+  { code: 'ps', translateCode: 'ps', name: 'Pashto', native: 'پښتو', speechCode: 'ps-AF' },
+  { code: 'pa', translateCode: 'pa', name: 'Punjabi', native: 'پنجابی', speechCode: 'pa-IN' },
+  { code: 'fa', translateCode: 'fa', name: 'Persian', native: 'فارسی', speechCode: 'fa-IR' },
+  { code: 'tr', translateCode: 'tr', name: 'Turkish', native: 'Türkçe', speechCode: 'tr-TR' },
+  { code: 'es', translateCode: 'es', name: 'Spanish', native: 'Español', speechCode: 'es-ES' },
+  { code: 'fr', translateCode: 'fr', name: 'French', native: 'Français', speechCode: 'fr-FR' },
+  { code: 'de', translateCode: 'de', name: 'German', native: 'Deutsch', speechCode: 'de-DE' },
+  { code: 'zh-CN', translateCode: 'zh-CN', name: 'Chinese', native: '中文', speechCode: 'zh-CN' },
+  { code: 'ja', translateCode: 'ja', name: 'Japanese', native: '日本語', speechCode: 'ja-JP' },
+  { code: 'ko', translateCode: 'ko', name: 'Korean', native: '한국어', speechCode: 'ko-KR' },
+  { code: 'ru', translateCode: 'ru', name: 'Russian', native: 'Русский', speechCode: 'ru-RU' },
+  { code: 'pt', translateCode: 'pt', name: 'Portuguese', native: 'Português', speechCode: 'pt-PT' },
+  { code: 'it', translateCode: 'it', name: 'Italian', native: 'Italiano', speechCode: 'it-IT' },
+  { code: 'bn', translateCode: 'bn', name: 'Bengali', native: 'বাংলা', speechCode: 'bn-IN' }
+];
